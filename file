@@ -32,7 +32,7 @@ class _FirstScreenState extends State<FirstScreen> {
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      // زر -
+                    
                       SizedBox(
                         width: 56,
                         height: 56,
@@ -47,8 +47,6 @@ class _FirstScreenState extends State<FirstScreen> {
                         ),
                       ),
                       const SizedBox(width: 40),
-
-                      // زر +
                       SizedBox(
                         width: 56,
                         height: 56,
